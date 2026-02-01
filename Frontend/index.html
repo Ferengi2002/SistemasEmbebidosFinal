@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>NEURAL PASS | IoT Control Control</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Dashboard en tiempo real para monitoreo de temperatura y control de acceso RFID con ESP32" />
+  <meta name="theme-color" content="#050510" />
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💠</text></svg>" />
+  
+  <!-- Preconnect for faster font loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Montserrat:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div id="app">
+      <!-- Loading State -->
+      <div style="
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 80vh;
+        gap: 1rem;
+      ">
+        <div style="
+          width: 48px;
+          height: 48px;
+          border: 3px solid rgba(14, 165, 233, 0.2);
+          border-top-color: #0ea5e9;
+          border-radius: 50%;
+          animation: spin 1s linear infinite;
+        "></div>
+        <p style="color: #94a3b8; font-family: system-ui, sans-serif;">Cargando dashboard...</p>
+      </div>
+      <style>
+        @keyframes spin {
+          to { transform: rotate(360deg); }
+        }
+      </style>
+    </div>
+  </div>
+  
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
